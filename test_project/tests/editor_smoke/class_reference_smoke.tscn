@@ -1,8 +1,8 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene format=3 uid="uid://snyfrhakvsk0"]
 
-[ext_resource type="Script" path="res://tests/editor_smoke/class_reference_probe.gd" id="1_probe"]
+[ext_resource type="Script" uid="uid://d4knuwwufuhd0" path="res://tests/editor_smoke/class_reference_probe.gd" id="1_probe"]
 
-[node name="ClassReferenceSmoke" type="Node"]
+[node name="ClassReferenceSmoke" type="Node" unique_id=1095566794]
 
-[node name="Probe" type="Node" parent="."]
+[node name="Probe" type="Node" parent="." unique_id=930151964]
 script = ExtResource("1_probe")
